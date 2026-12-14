@@ -63,7 +63,7 @@ services:
     pids_limit: 256
 
   open-webui:
-    image: ghcr.io/open-webui/open-webui:v0.12.0@sha256:1565038903151ced924b5a3226f73f40f16963df4b910441f6391f10144afdaa
+    image: ghcr.io/open-webui/open-webui:v0.14.0@sha256:91698f9fdb11b70a07db780f95a1d4dd06ffdfa36a0830424bb0ff4312e12c10
     restart: unless-stopped
     depends_on:
       kitegate:
